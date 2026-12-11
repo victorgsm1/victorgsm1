@@ -1,6 +1,6 @@
 ## Ola Sou o Victor e seja bem vindo ao meu perfil !
 
-Olá, sou o Victor, desenvolvedor front-end em formação, e atualmente estou estudando para me tornar um desenvolvedor full-stack.
+Olá, sou o Victor, desenvolvedor front-end, e atualmente estou estudando para me tornar um desenvolvedor full-stack.
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
